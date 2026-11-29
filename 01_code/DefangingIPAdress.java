@@ -5,6 +5,7 @@ class Solution {
             if(c == '.') sb.append("[.]");
             else sb.append(c);
            // sb.append((c== '.') ? "[.]" : c);
+
         }
         return sb.toString();
     }
