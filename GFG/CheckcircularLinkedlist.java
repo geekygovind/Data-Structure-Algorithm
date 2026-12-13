@@ -10,6 +10,7 @@ class Node
     }
 }
 */
+
 class Solution {
     boolean isCircular(Node head) {
         // code here
