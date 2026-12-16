@@ -2,7 +2,7 @@ class Solution {
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
         List<List<Integer>> result = new ArrayList<>();
         backtrack(candidates, target, 0, new ArrayList<>(), result);
-        return result;
+        return result; 
     }
 
     private void backtrack(int[] arr, int target, int index, List<Integer> current,
