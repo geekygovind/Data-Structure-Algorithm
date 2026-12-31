@@ -8,7 +8,6 @@ class Solution {
             }
             digits[i] = 0;
         }
-
         int[] nn = new int[n+1];
           nn[0] = 1;
           return nn;
